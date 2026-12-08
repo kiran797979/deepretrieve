@@ -1,0 +1,11 @@
+[
+  {"query":"photovoltaic sunlight inverter","document_id":"solar_en"},
+  {"query":"cell voltage temperature batteries","document_id":"battery_en"},
+  {"query":"turbinas movimiento agua electricidad","document_id":"agua_es"},
+  {"query":"árboles sombra olas de calor","document_id":"clima_es"},
+  {"query":"ड्रिप सिंचाई पानी जड़ों","document_id":"krishi_hi"},
+  {"query":"रेलवे संकेत सुरक्षित दूरी","document_id":"rail_hi"},
+  {"query":"photovolatic","document_id":"solar_en"},
+  {"query":"batery","document_id":"battery_en"},
+  {"query":"turbinaz","document_id":"agua_es"}
+]

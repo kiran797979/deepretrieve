@@ -1,0 +1,8 @@
+[
+  {"id":"solar_en","language":"en","text":"Solar panels convert sunlight into electricity using photovoltaic cells. A home inverter changes direct current into alternating current."},
+  {"id":"battery_en","language":"en","text":"Lithium-ion batteries store electrical energy. Battery management systems monitor cell voltage and temperature to reduce safety risks."},
+  {"id":"agua_es","language":"es","text":"La energía hidroeléctrica aprovecha el movimiento del agua para producir electricidad. Las turbinas convierten energía mecánica en energía eléctrica."},
+  {"id":"clima_es","language":"es","text":"El cambio climático aumenta la frecuencia de olas de calor. La adaptación urbana incluye árboles, sombra y sistemas de alerta."},
+  {"id":"krishi_hi","language":"hi","text":"कृषि में ड्रिप सिंचाई पानी की बचत करती है। यह विधि पानी को सीधे पौधों की जड़ों तक पहुंचाती है।"},
+  {"id":"rail_hi","language":"hi","text":"रेलवे संकेत प्रणाली ट्रेन की गति और सुरक्षित दूरी नियंत्रित करती है। स्वचालित संकेत दुर्घटना के जोखिम को घटाते हैं।"}
+]
