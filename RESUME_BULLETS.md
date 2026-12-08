@@ -1,6 +1,6 @@
 # DeepRetrieve resume draft
 
-**Stack:** Python, scikit-learn, sparse TF-IDF, GitHub Actions. **Target role:** AI Engineer. **GitHub URL:** pending public repository creation.
+**Stack:** Python, scikit-learn, sparse TF-IDF, GitHub Actions. **Target role:** AI Engineer. **GitHub URL:** https://github.com/kiran797979/deepretrieve.
 
 ```latex
 \item Implemented a multilingual hybrid search pipeline combining word and character TF-IDF with reciprocal-rank fusion and query-coverage reranking, retaining source offsets for verifiable citations.
